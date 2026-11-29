@@ -331,6 +331,8 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [Ship-Ready Lite](https://github.com/getshipready/ship-ready-skills) - MIT-licensed Agent Skills plus an offline quick scan (standard-library Python, no network calls) that reads an AI-built repo for committed secrets, Supabase tables with RLS off, `using (true)` policies, views without `security_invoker`, API routes with no caller check and unsigned Stripe webhooks.
 - [AI Apps That Work security checklist](https://aiappsthatwork.com/tools/vibe-coding-security-checklist) - Free in-browser checklist of 20 checks for apps built with Lovable, Bolt, Cursor or v0, in five groups: who can read your data, keys and secrets, requests that check who's asking, abuse and surprise bills, and AI features. Each check has a prompt to paste into your coding agent. No sign-up; ticks are saved only in your browser.
 
+- **[vibe-security-guard](https://github.com/Tomsabay/vibe-security-guard)** - Zero-dependency 20ms pre-launch static security scanner + `SKILL.md` for Cursor, Bolt, Lovable, and Claude Code apps (14 rules: leaked keys, SQLi, SSRF, open CORS, missing RLS/JWT auth). [Free Online Scanner](https://stylefuse.top/vibe-guard/).
+
 ## Documentation for AI Coding
 
 - [AI Game Dev Framework](https://github.com/Cooperzheng/ai-game-dev-framework) - MIT-licensed documentation and agent workflow starter for game development, with design decision boundaries, project onboarding, and versioned delivery reviews.
