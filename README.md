@@ -354,6 +354,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [SkillHey](https://skillhey.com) - Free, searchable directory of Claude/agent Skills (SKILL.md) by category, with install guides for Claude Code, Codex, and Cursor.
 - [Wikivibe](https://wikivibe.ru/en/) - Practical knowledge base for AI-assisted development with guides, a glossary, jobs, and a public MCP endpoint.
 - [QuotaBurn](https://quotaburn.com/) - Free, source-linked tracker of AI coding agent prices and usage limits (Claude Code, Cursor, Codex, Copilot, Windsurf, Devin, Gemini CLI) with a monthly cost calculator and 18 model API prices.
+- [GeminiReset](https://geminireset.com/) - Source-linked timeline of public Gemini quota reset announcements for Google Antigravity, including dates and affected models.
 - [Vibe Coding with Confidence](https://zalt.me/guides/vibe-coding) - Web handbook on building AI-assisted apps that work beyond the demo: plan, build, debug, harden, ship, operate, and scale.
 - [OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) - Dated archive of what the coding agents themselves are told: system prompts and tool schemas from 43 products, 44 of them recorded off the wire with a command that reproduces each. Useful when an AGENTS.md or CLAUDE.md is not having the effect you expect and you want to read what it is competing with.
 
