@@ -96,6 +96,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [OpenTandem](https://github.com/opentandem/opentandem) - workspace that puts Claude Code, Codex, OpenCode and 15 more coding-agent CLIs on all your computers in one page, so you can start, switch and follow tasks from your phone; switch agent or model inside a task without losing the conversation, see live quota, and preview a localhost page on your phone. The CLI and Runner are open source (AGPL-3.0), and the web and mobile app are a hosted service.
 - [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - open-source (MIT) macOS daemon and plugin that controls local Google Antigravity (`agy`) terminal sessions and background `agy acp` sessions from WeCom on your phone over an outbound WebSocket connection with no public server, supporting session resume, attachments, model/mode switching, tool-approval cards, and artifact retrieval (Chinese UI & commands).
 - [Cawide](https://cawide.dev) - Native iPhone app and open source CLI to run Claude Code, Codex, OMP and OpenCode on your computer and control them from your phone with a PTY terminal, one-tap approvals, Git diff review, and encrypted peer-to-peer QUIC connection.
+- [Multigravity](https://github.com/GHSaiMo/antigravity-mobile) - open-source (MIT) native iOS and Android apps and a web client backed by a local Go gateway (`mgy`) for controlling local Google Antigravity coding sessions over LAN or an end-to-end encrypted relay, with remote tool approvals, `/swarm` board views, multi-account quota monitoring, and iOS APNs lock-screen approvals, Dynamic Island Live Activities, and offline Demo Mode.
 
 ## IDEs and Code Editors
 
@@ -153,6 +154,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) - Open-source macOS and Windows workbench for running Claude Code, Codex, or DeepSeek Harness in local project workspaces and handing tasks to an agent on another online device under the same account.
 - [Codealong](https://github.com/codealong/codealong) - Open-source (Apache-2.0) desktop app for macOS and Linux that groups coding-agent sessions by repository, worktree, and pull request. It supports approvals and optional agent-drafted PR reviews.
 - [TernaryCode](https://github.com/ilhamnadhif/ternarycode) - MIT-licensed desktop workspace for macOS, Windows, and Linux that runs Claude Code, Codex, OpenCode, and Antigravity CLI across projects. Includes agent status and approval alerts, Git worktrees, and a local Wi-Fi phone companion.
+- [Mel](https://openmel.dev) - Terminal for macOS, Windows, and Linux with a built-in coding agent that runs on your own API keys or Mel credits. It can also run locally installed CLIs such as Claude Code and Codex in tabs or splits.
 
 ## Plugins and Extensions
 
