@@ -153,6 +153,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) - Open-source macOS and Windows workbench for running Claude Code, Codex, or DeepSeek Harness in local project workspaces and handing tasks to an agent on another online device under the same account.
 - [Codealong](https://github.com/codealong/codealong) - Open-source (Apache-2.0) desktop app for macOS and Linux that groups coding-agent sessions by repository, worktree, and pull request. It supports approvals and optional agent-drafted PR reviews.
 - [TernaryCode](https://github.com/ilhamnadhif/ternarycode) - MIT-licensed desktop workspace for macOS, Windows, and Linux that runs Claude Code, Codex, OpenCode, and Antigravity CLI across projects. Includes agent status and approval alerts, Git worktrees, and a local Wi-Fi phone companion.
+- [Mel](https://openmel.dev) - Terminal for macOS, Windows, and Linux with a built-in coding agent that runs on your own API keys or Mel credits. It can also run locally installed CLIs such as Claude Code and Codex in tabs or splits.
 
 ## Plugins and Extensions
 
