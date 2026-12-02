@@ -223,7 +223,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Scalekit](https://github.com/scalekit-inc/authstack/) - Agent skills and plugin for Claude Code, Codex, Cursor and GitHub Copilot (`npx @scalekit-inc/cli setup`) that add Scalekit, an AI agent integrations platform and MCP gateway, to the app you're building, so its agents call tools through each user's connected accounts. Requires a Scalekit account; free tier available.
 - [LogBrew](https://github.com/LogBrewCo/skills) - MIT-licensed agent skills and plugins with a hosted MCP server for adding error tracking, investigating production errors with related logs and traces, and comparing deployments. Requires a LogBrew account. Free plan available.
 - [Klar](https://github.com/klar-run/klar) - MIT-licensed Claude Code plugin and local MCP server (`klar-mcp`) that let coding agents add React chart components in plain SVG and example dashboards to an app; the charts also install with npm or the shadcn CLI.
-- [Importly](https://www.importly.io) - Remote MCP server and API that let Claude Code, Cursor and other agents turn any video or audio link (YouTube, TikTok, podcasts and more) into files, transcripts and metadata: paste a URL and get the file, transcript or metadata back in your app, working from servers and agent sandboxes. Free $3 credit to start, no card.
+- [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
 
 ## Command Line Tools
 
