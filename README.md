@@ -411,6 +411,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [Self-Hosted Orbi Guide](https://orbi.build/guides/self-hosted-coding-agent/) - Guide to running the open-source Orbi coding agent with GitHub Issues. Covers machine and model setup, scheduled runs, and how self-hosting compares with Orbi Cloud on maintenance, cost, and usage limits.
 - [nihongo-ui-lite](https://github.com/nihongo-ui/nihongo-ui-lite) - Free, MIT-licensed DESIGN-ja-lite.md rule file for Claude Code, Cursor and v0 that sets Japanese fonts, line-height, line length and kinsoku line-breaking, plus a Playwright checker that counts broken headings, tight line-height, small text and kinsoku violations at 375px and 1280px.
 - [TerminalBlog OSS Coding Agent Leaderboard](https://terminalblog.com/leaderboard/) - Daily ranking of 21 open-source coding agents (Codex CLI, OpenCode, Gemini CLI, Cline, Goose and others) by weekly npm/PyPI downloads, GitHub stars and forks, 30-day commits and new issues, with every source linked and the weighting published.
+- [Cursor DeepSeek Template](https://github.com/bshx2024/cursor-deepseek-template) - MIT-licensed starter configuration (.cursorrules, .cursor/rules/deepseek.mdc, .env.example, and a Node.js connection test script) for running Cursor, Claude Code CLI, and Cline / Roo Code through the APIVALE OpenAI- and Anthropic-compatible gateway.
 
 ## News and Social Media
 
