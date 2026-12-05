@@ -155,6 +155,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Codealong](https://github.com/codealong/codealong) - Open-source (Apache-2.0) desktop app for macOS and Linux that groups coding-agent sessions by repository, worktree, and pull request. It supports approvals and optional agent-drafted PR reviews.
 - [TernaryCode](https://github.com/ilhamnadhif/ternarycode) - MIT-licensed desktop workspace for macOS, Windows, and Linux that runs Claude Code, Codex, OpenCode, and Antigravity CLI across projects. Includes agent status and approval alerts, Git worktrees, and a local Wi-Fi phone companion.
 - [Mel](https://openmel.dev) - Terminal for macOS, Windows, and Linux with a built-in coding agent that runs on your own API keys or Mel credits. It can also run locally installed CLIs such as Claude Code and Codex in tabs or splits.
+- [Lidnight](https://lidnight.app/en/) - Native macOS menu bar app (Apple Silicon, macOS 13+) for Claude Code, Codex, Antigravity, Gemini CLI, and Kiro: tracks session limits and local token usage, monitors Mac resources, keeps a MacBook awake with the lid closed while agents run, and lets you answer permission prompts from your phone. Free lid-open tier with trial; Pro is $9.99 one-time.
 
 ## Plugins and Extensions
 
