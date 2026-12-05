@@ -340,6 +340,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [vetkit](https://vetkit.dev/en/check/) - Free check of a public GitHub repo with no sign-in. Reads the latest commit and counts secret keys behind `VITE_` or `NEXT_PUBLIC_` variables, Supabase tables without RLS, policies that let a user change their own role, committed secrets and vulnerable dependencies. Shows counts only; sign in to see the file, line and a suggested fix. Also runs from an MCP server and a VS Code extension.
 - [agentwhy](https://github.com/karolkozer/agentwhy) - Apache-2.0 local CLI (`npx @agentwhy/cli`) that refuses an AI coding agent's obvious reads of `.env` files and keys, and reads the session records Claude Code, Codex and GitHub Copilot keep to show which private file the agent reached, why, and which key to change. Not a sandbox.
 - [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) - Apache-2.0 CLI that scans MCP server source and packages for unsafe data flows, checks remote servers for authentication, and reports findings and coverage gaps in SARIF for CI.
+- [12happy](https://www.12hpy.com/?utm_source=awesome-vibe-coding-resources&utm_medium=github-list) - Uptime monitoring for an app after launch: checks the live URL from New York, Amsterdam or Tel Aviv, confirms a failure from a second location, and alerts by email, Slack, Discord, Telegram or push. Free plan: 50 monitors checked every 5 minutes and one public status page, no card.
 
 ## Documentation for AI Coding
 
