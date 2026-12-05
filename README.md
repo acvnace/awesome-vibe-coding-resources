@@ -228,6 +228,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 
 ## Command Line Tools
 
+- [Kling AI CLI](https://www.npmjs.com/package/@klingai/cli-global) - Official OAuth-authenticated terminal client for Kling AI Global image and video generation, task status, Elements, and motion control through Kling’s hosted MCP service (`npm i -g @klingai/cli-global`).
 - [anthropics/claude-code](https://github.com/anthropics/claude-code) - Coding agent that understands your codebase, automates tasks, explains code, and manages git, all via natural language.
 - [MyVibe](https://www.myvibe.so) - Instant deployment for vibe-coded apps via Claude Code.
 - [aider](https://aider.chat/) - AI pair programming in your terminal.
