@@ -82,7 +82,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [iavica](https://iavica.com/) - storage, email sign-in, sharing and hosting for the single-file HTML apps that ChatGPT, Claude or Gemini write: the assistant connects it from one sentence in the prompt, and the app gets its own address at name.iavica.app, private or public.
 - [Vibes DIY](https://vibes.diy/) - Browser-based AI app builder: describe an app in a sentence and get a hosted web app with synced data, sign-in and a shareable link; agents can build apps through the `npx vibes-diy` CLI or MCP.
 - [ThreeNative Studio](https://threenative.com/studio/) - chat with an AI agent to build a 3D Three.js game, play it in a live preview, and export the TypeScript source; free trial, no card.
-- [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html) - hosted Linux desktop with its own fixed Taiwan residential IP, opened in the browser, with VS Code, Cursor, Codex and Gemini CLI preinstalled so long agent sessions keep running after you close the tab. 6-hour free trial, then monthly plans; bring your own AI accounts.
+- [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html) - hosted Windows desktop (Windows Server 2022) opened in the browser, one personal Windows account per user, with VS Code, Cursor, Codex and Claude Code preinstalled; the desktop stays as you left it after you close the tab. 6-hour free trial, then hour packs or a monthly plan; bring your own AI accounts.
 
 ## Mobile-first Tools
 
