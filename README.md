@@ -227,6 +227,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [LogBrew](https://github.com/LogBrewCo/skills) - MIT-licensed agent skills and plugins with a hosted MCP server for adding error tracking, investigating production errors with related logs and traces, and comparing deployments. Requires a LogBrew account. Free plan available.
 - [Klar](https://github.com/klar-run/klar) - MIT-licensed Claude Code plugin and local MCP server (`klar-mcp`) that let coding agents add React chart components in plain SVG and example dashboards to an app; the charts also install with npm or the shadcn CLI.
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
+- [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) - Coding-agent skill pack for non-engineers: a Define/Plan/Build/Verify loop, stakes tiers, and behavioural tests that refuse to ship past a failed check.
 
 ## Command Line Tools
 
