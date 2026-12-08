@@ -287,7 +287,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [bdy](https://buddy.works/docs/cli) - Buddy.Works CLI that a coding agent or a person can drive from the terminal: create cloud sandboxes, run commands and apps in them and expose them on public endpoints, run pipelines, open tunnels to localhost, and proxy the Buddy MCP server with `bdy mcp`. Installs with `npm i -g bdy` or Homebrew.
 - [catude](https://github.com/catude/catude) - Terminal app and CLI that shows where Claude Code tokens go, what loads into each session's context, and what subagents cost, with per-project switches for skills and MCP servers. MIT, single Go binary, no telemetry.
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
-- [QCode.cc](https://qcode.cc) - Independent API service for coding agents: one key serves an Anthropic Messages endpoint and an OpenAI-compatible endpoint, so Claude Code, Codex CLI, Cursor and other tools work by changing the base URL; Claude and GPT models are billed at the providers' list prices (rate x1.0) against prepaid quota, with GLM, Kimi, DeepSeek and Qwen on the same key. Paid only: one-time packs from $4 ($30 of quota for 7 days) or plans from $9/month ($5 of quota per day).
+- [QCode.cc](https://qcode.cc) - Independent paid API gateway for coding agents, with Anthropic Messages and OpenAI-compatible endpoints and GPT access for Codex CLI. [Pricing and compatibility](https://qcode.cc/en/pricing).
 
 ## Security & Pre-Deploy Checks
 
