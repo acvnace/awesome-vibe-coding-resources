@@ -227,6 +227,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [LogBrew](https://github.com/LogBrewCo/skills) - MIT-licensed agent skills and plugins with a hosted MCP server for adding error tracking, investigating production errors with related logs and traces, and comparing deployments. Requires a LogBrew account. Free plan available.
 - [Klar](https://github.com/klar-run/klar) - MIT-licensed Claude Code plugin and local MCP server (`klar-mcp`) that let coding agents add React chart components in plain SVG and example dashboards to an app; the charts also install with npm or the shadcn CLI.
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Claude Code plugin, `imba-agent` skill and dual remote Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` keyless read-only + `https://imbawallet.com/mcp/spend` Ed25519 prepaid spend) that let coding and autonomous agents check live pricing and issue virtual Visa/Mastercard cards, 150+ country travel eSIMs and ~20,000 digital gift cards with zero crypto-withdrawal endpoints. Free keyless docs & quotes; prepaid balance for purchases.
 
 ## Command Line Tools
 
