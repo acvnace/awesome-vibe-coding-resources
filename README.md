@@ -158,6 +158,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Mel](https://openmel.dev) - Terminal for macOS, Windows, and Linux with a built-in coding agent that runs on your own API keys or Mel credits. It can also run locally installed CLIs such as Claude Code and Codex in tabs or splits.
 - [Molt Code](https://moltcode.com/) - Desktop app for macOS and Linux where a team tags Claude Code, Codex, OpenCode and other agent CLIs in shared threads. Each run happens on a signed-in member's own computer, using that computer's checkout and logins, and the agent posts its result back to the thread. Closed-source; the desktop app is free and shared workspaces are paid.
 - [Ninja Builder](https://www.ninjabuilder.app/) - Desktop app for macOS, Windows, and Linux that works with your existing AI accounts, API keys, or local models. Build with agents, review changes in the live preview, and restore checkpoints. Closed source; 14-day free trial, then paid.
+- [VelCode](https://huanvel.com/download/) - Desktop workspace for macOS (Apple Silicon and Intel) and Windows with an Android companion that bundles Claude Code, OpenAI Codex CLI, and Gemini CLI in one window, featuring Git worktrees, diff review, unified Skills/MCP management, and encrypted LAN/relay mobile control. Free client; works with your own API keys, official CLI logins, or Huanvel accounts.
 
 ## Plugins and Extensions
 
