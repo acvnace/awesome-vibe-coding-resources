@@ -109,6 +109,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 
 ## Desktop Apps
 
+- [Exord](https://github.com/getexord/exord) - Open-source Windows 11 Rust + Tauri overlay (`Ctrl + Shift + Space`) that attaches exact `@file` context, skips `.env*` on disk, and masks secrets best-effort before prompting Claude Code or Cursor.
 - [BitFun](https://github.com/GCWing/BitFun) - Open-source cross-platform desktop AI agent that plans, edits, tests, and commits in real Git repositories, while also handling browser, terminal, desktop-app, and remote-workspace tasks through MCP, Skills, Hooks, and task-specific Mini Apps.
 - [Blume](https://blume.codes/) - Desktop sidecar that monitors coding-agent sessions, shows the rules, skills, and hooks shaping each run, tracks usage across Claude Code, Codex, Cursor, omp, and Pi, and keeps chat history local.
 - [codename goose](https://block.github.io/goose/) - Local, on-machine AI Agent that allows you to use any LLM and add any MCP servers as extensions
