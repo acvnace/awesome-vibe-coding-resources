@@ -228,6 +228,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [LogBrew](https://github.com/LogBrewCo/skills) - MIT-licensed agent skills and plugins with a hosted MCP server for adding error tracking, investigating production errors with related logs and traces, and comparing deployments. Requires a LogBrew account. Free plan available.
 - [Klar](https://github.com/klar-run/klar) - MIT-licensed Claude Code plugin and local MCP server (`klar-mcp`) that let coding agents add React chart components in plain SVG and example dashboards to an app; the charts also install with npm or the shadcn CLI.
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
+- [uberdesigner](https://uberdesigner.ai/mcp) - Remote MCP server (`https://uberdesigner.ai/api/mcp`, OAuth sign-in, no API key) that lets coding agents browse and pull uberdesigner's AI website templates: 400+ prompts for Claude Code, Cursor or Codex that rebuild finished designs, each with its Vite + React project and, for many, a Figma file. A free account gets free templates daily; Pro unlocks all.
 
 ## Command Line Tools
 
