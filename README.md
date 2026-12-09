@@ -158,6 +158,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Mel](https://openmel.dev) - Terminal for macOS, Windows, and Linux with a built-in coding agent that runs on your own API keys or Mel credits. It can also run locally installed CLIs such as Claude Code and Codex in tabs or splits.
 - [Molt Code](https://moltcode.com/) - Desktop app for macOS and Linux where a team tags Claude Code, Codex, OpenCode and other agent CLIs in shared threads. Each run happens on a signed-in member's own computer, using that computer's checkout and logins, and the agent posts its result back to the thread. Closed-source; the desktop app is free and shared workspaces are paid.
 - [Ninja Builder](https://www.ninjabuilder.app/) - Desktop app for macOS, Windows, and Linux that works with your existing AI accounts, API keys, or local models. Build with agents, review changes in the live preview, and restore checkpoints. Closed source; 14-day free trial, then paid.
+- [Slipout](https://slipout.app/) - Native macOS away-screen for AI coding agents: locks keyboard and mouse across all displays with one shortcut while keeping your Mac awake, blurs code behind Frosted Glass (or switches to 100% transparent read-only lock), and displays live progress and amber approval alerts for Claude Code, Codex, Antigravity, Cursor, Gemini CLI, OpenCode, Kimi Code, and local stdio MCP. Closed source; 7-day free trial, then one-time license.
 
 ## Plugins and Extensions
 
