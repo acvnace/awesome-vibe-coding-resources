@@ -228,6 +228,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [LogBrew](https://github.com/LogBrewCo/skills) - MIT-licensed agent skills and plugins with a hosted MCP server for adding error tracking, investigating production errors with related logs and traces, and comparing deployments. Requires a LogBrew account. Free plan available.
 - [Klar](https://github.com/klar-run/klar) - MIT-licensed Claude Code plugin and local MCP server (`klar-mcp`) that let coding agents add React chart components in plain SVG and example dashboards to an app; the charts also install with npm or the shadcn CLI.
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
+- [Multiplayer Agent](https://github.com/multiplayeragent/multiplayer-agent) - Claude Code plugin and remote MCP server that make a vibe-coded browser game online multiplayer: rooms, shared state, saves and leaderboards with no server to write, then publish it at a share link. No account needed to start; free tier, paid plans.
 
 ## Command Line Tools
 
