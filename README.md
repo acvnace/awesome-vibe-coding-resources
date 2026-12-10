@@ -62,6 +62,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [onomeo](https://onomeo.com/) - builds small browser games from a one-sentence prompt, using free models with no card required; in public beta.
 - [ArtiGram](https://artigram.cafeboon.com) - free place to publish what your AI built (HTML, React, SVG, Markdown, Mermaid) as a live shareable page, with a hosted [MCP server](https://artigram.cafeboon.com/mcp) so Claude and other agents can search and post.
 - [FileShare Pro](https://file-share-pro.com/) - host the HTML file or folder your AI tool made (a Claude artifact, ChatGPT canvas or exported build) at a link that stays out of search; replace the file and the same link shows the new version, and viewers can comment on the page without an account. Has an MCP server so Claude can publish pages. Free plan.
+- [Handoff](https://handoff.host/) - host an HTML, Markdown or image file your AI tool made at a link viewers open without an account; upload to the same slug and the link stays, with earlier versions at /v/N/. Upload in the browser, through the API or with an agent skill. Free plan; Pro is $5/month.
 
 - [Massvai](https://massvai.com/) - AI agent that builds full-stack Next.js apps from a prompt, with live preview, Supabase setup, GitHub sync and one-click Vercel deploy.
 - [SPOE](https://spoe.ai/) - prompt to a full-stack Next.js, Fastify and Postgres app; a second model from another family reviews every change, and the export is signed and runs with docker compose up, with nothing of SPOE inside.
