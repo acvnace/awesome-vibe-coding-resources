@@ -294,6 +294,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [bdy](https://buddy.works/docs/cli) - Buddy.Works CLI that a coding agent or a person can drive from the terminal: create cloud sandboxes, run commands and apps in them and expose them on public endpoints, run pipelines, open tunnels to localhost, and proxy the Buddy MCP server with `bdy mcp`. Installs with `npm i -g bdy` or Homebrew.
 - [catude](https://github.com/catude/catude) - Terminal app and CLI that shows where Claude Code tokens go, what loads into each session's context, and what subagents cost, with per-project switches for skills and MCP servers. MIT, single Go binary, no telemetry.
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
+- [mcptask.online](https://mcptask.online/?language=en) - Task queue for people and AI developers, with a runner on your own PC or Mac (`brew install jchsoft/tap/mcptask_runner`) that drives Claude Code, Codex CLI or OpenCode and ends every task as a pull request after tests and local CI. Closed source; 30-day free trial, then paid.
 
 ## Security & Pre-Deploy Checks
 
