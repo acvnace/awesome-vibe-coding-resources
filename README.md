@@ -293,6 +293,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [bdy](https://buddy.works/docs/cli) - Buddy.Works CLI that a coding agent or a person can drive from the terminal: create cloud sandboxes, run commands and apps in them and expose them on public endpoints, run pipelines, open tunnels to localhost, and proxy the Buddy MCP server with `bdy mcp`. Installs with `npm i -g bdy` or Homebrew.
 - [catude](https://github.com/catude/catude) - Terminal app and CLI that shows where Claude Code tokens go, what loads into each session's context, and what subagents cost, with per-project switches for skills and MCP servers. MIT, single Go binary, no telemetry.
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
+- [cocomem](https://github.com/cocoindex-io/cocomem) - Apache-2.0 local full-text search over the session logs that Claude Code, Codex, Gemini CLI, opencode and Cursor already keep on disk: one SQLite FTS5 index, no model, and the logs stay on the machine. The agent searches and reads its earlier sessions through a CLI, a stdio MCP server and a skill; Claude Code also gets a brief at session start and a pointer after compaction. Python 3.11+, macOS and Linux.
 
 ## Security & Pre-Deploy Checks
 
