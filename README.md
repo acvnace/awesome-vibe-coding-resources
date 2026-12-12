@@ -294,6 +294,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [bdy](https://buddy.works/docs/cli) - Buddy.Works CLI that a coding agent or a person can drive from the terminal: create cloud sandboxes, run commands and apps in them and expose them on public endpoints, run pipelines, open tunnels to localhost, and proxy the Buddy MCP server with `bdy mcp`. Installs with `npm i -g bdy` or Homebrew.
 - [catude](https://github.com/catude/catude) - Terminal app and CLI that shows where Claude Code tokens go, what loads into each session's context, and what subagents cost, with per-project switches for skills and MCP servers. MIT, single Go binary, no telemetry.
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
+- [Michelin](https://github.com/krishansubudhi/michelin) - Eval harness for AI agents. You write a user journey in YAML (what the user does, what should be true after), an LLM drives your agent through it and blind LLM judges score the evidence; each suite ships a case that must fail. Needs the claude CLI. MIT, on npm as michelin-eval.
 
 ## Security & Pre-Deploy Checks
 
