@@ -351,6 +351,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) - Apache-2.0 CLI that scans MCP server source and packages for unsafe data flows, checks remote servers for authentication, and reports findings and coverage gaps in SARIF for CI.
 - [BlackAudit](https://blackaudit.app) - Closed-source security scanner for web apps. The free preview shows a score and finding counts (confirmed email required). Audit ($99 once per app) and Watch ($39/month) add live checks after ownership verification, with evidence and fix suggestions for each finding.
 
+- [isitcooked](https://github.com/ukraine/isitcooked) - Free passive pre-launch scan with a zero-dependency CLI and GitHub Action: checks security headers, SPF/DMARC, exposed /.env and /.git, and public source maps, all locally with no API key.
 ## Documentation for AI Coding
 
 - [AI Game Dev Framework](https://github.com/Cooperzheng/ai-game-dev-framework) - MIT-licensed documentation and agent workflow starter for game development, with design decision boundaries, project onboarding, and versioned delivery reviews.
