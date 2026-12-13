@@ -1,5 +1,5 @@
-<img width="1821" height="519" alt="{FBDCAB2D-B584-4CA0-AD92-6F788DE8D9F4}" src="https://github.com/user-attachments/assets/e01eec5b-04aa-45c3-900e-9befc84487f5" /><p align="center">
-    <img width="200" height="auto" src="https://bestvibecoding.org/logo.png"/>
+<p align="center">
+  <img width="200" height="auto" src="https://bestvibecoding.org/logo.png"/>
 </p>
 
 # Awesome Vibe Coding Resources
@@ -109,7 +109,6 @@ Add resources that help people build, test, or ship software with AI. Use the re
 
 ## Desktop Apps
 
-- [Exord](https://github.com/getexord/exord) - Open-source (AGPL-3.0) Windows 11 overlay (`Ctrl + Shift + Space`) that rewrites a selected prompt with your own LLM key, adding context from `@file` mentions and project files. It skips `.env*` and key files when indexing and masks secrets in the rewrite request.
 - [BitFun](https://github.com/GCWing/BitFun) - Open-source cross-platform desktop AI agent that plans, edits, tests, and commits in real Git repositories, while also handling browser, terminal, desktop-app, and remote-workspace tasks through MCP, Skills, Hooks, and task-specific Mini Apps.
 - [Blume](https://blume.codes/) - Desktop sidecar that monitors coding-agent sessions, shows the rules, skills, and hooks shaping each run, tracks usage across Claude Code, Codex, Cursor, omp, and Pi, and keeps chat history local.
 - [codename goose](https://block.github.io/goose/) - Local, on-machine AI Agent that allows you to use any LLM and add any MCP servers as extensions
@@ -161,6 +160,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Ninja Builder](https://www.ninjabuilder.app/) - Desktop app for macOS, Windows, and Linux that works with your existing AI accounts, API keys, or local models. Build with agents, review changes in the live preview, and restore checkpoints. Closed source; 14-day free trial, then paid.
 - [Slipout](https://slipout.app/) - Native macOS away-screen for AI coding agents: locks keyboard and mouse across all displays with one shortcut while keeping your Mac awake, blurs code behind Frosted Glass (or switches to 100% transparent read-only lock), and displays live progress and amber approval alerts for Claude Code, Codex, Antigravity, Cursor, Gemini CLI, OpenCode, Kimi Code, and local stdio MCP. Closed source; 7-day free trial, then one-time license.
 - [Super Agent](https://super-agent.team/) - Desktop app for macOS and Windows plus a web app that runs Claude Code or Codex across your own computers, and you chat with its bots from a browser, including on your phone. Each bot has its own autonomy level, from read only to full access, and by default the agent's own reviewer decides so only possibly unsafe actions ask you; Pro adds an assistant that hands tasks to the right bot and reports back, plus WeChat and Telegram. Closed source; free plan, Pro $14.90/month.
+- [Exord](https://github.com/getexord/exord) - Open-source (AGPL-3.0) Windows 11 overlay (`Ctrl + Shift + Space`) that rewrites a selected prompt with your own LLM key, adding context from `@file` mentions and project files. It skips `.env*` and key files when indexing and masks secrets in the rewrite request.
 
 ## Plugins and Extensions
 
