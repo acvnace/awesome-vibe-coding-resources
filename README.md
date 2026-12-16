@@ -297,6 +297,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [catude](https://github.com/catude/catude) - Terminal app and CLI that shows where Claude Code tokens go, what loads into each session's context, and what subagents cost, with per-project switches for skills and MCP servers. MIT, single Go binary, no telemetry.
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
 - [Endless Mind](https://github.com/freeideas/EndlessMind) - Open-source (MIT or Apache-2.0) `endlessmind` CLI that runs a multiplayer browser game written by a coding agent and gives it a public link through a relay. Players join in the browser with no install or account, and the link works while the host program keeps running.
+- [AgentBox](https://github.com/madarco/agentbox) - Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac or in the cloud.
 
 ## Security & Pre-Deploy Checks
 
