@@ -165,6 +165,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 ## Plugins and Extensions
 
 - [Cline](https://cline.bot/) - AI assistant that can use your CLI aNd Editor, for VS Code.
+- [Computer Use Mini](https://github.com/joenayer/computer-use-mini) - Single-binary Rust MCP server (MIT or Apache-2.0) with an unpacked Chrome extension that gives Claude Code, Codex, Cursor and Gemini CLI a signed-in Chrome browser, persistent shells, local files and optional desktop control on Linux and Windows. Listens on localhost; an optional Cloudflare tunnel exposes it at a public URL.
 - [Roo Code](https://github.com/RooVetGit/Roo-Code) - Fork of cline with extra features/enhancements
 - [avante.nvim](https://github.com/yetone/avante.nvim) - Neovim plugin designed to emulate the behavior of the Cursor AI IDE. It provides AI-driven code suggestions and allows you to apply recommendations directly to your source files with minimal effort.
 - [backnotprop/prompt-tower](https://github.com/backnotprop/prompt-tower) - A tool that helps you build prompts with many code blocks.
