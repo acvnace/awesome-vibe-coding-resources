@@ -82,6 +82,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [iavica](https://iavica.com/) - storage, email sign-in, sharing and hosting for the single-file HTML apps that ChatGPT, Claude or Gemini write: the assistant connects it from one sentence in the prompt, and the app gets its own address at name.iavica.app, private or public.
 - [Vibes DIY](https://vibes.diy/) - Browser-based AI app builder: describe an app in a sentence and get a hosted web app with synced data, sign-in and a shareable link; agents can build apps through the `npx vibes-diy` CLI or MCP.
 - [ThreeNative Studio](https://threenative.com/studio/) - chat with an AI agent to build a 3D Three.js game, play it in a live preview, and export the TypeScript source; free trial, no card.
+- [Turbofy](https://turbofy.com/) - AI app builder for business apps such as internal tools and client portals: describe the app in chat and get tables, screens, user logins and automation flows in one workspace, with a hosted [MCP server](https://docs.turbofy.com/en/mcp) so Claude Code, Codex, Cursor and OpenCode can build in the same workspace. Free plan available.
 
 ## Mobile-first Tools
 
