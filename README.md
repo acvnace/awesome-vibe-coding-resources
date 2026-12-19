@@ -350,6 +350,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [agentwhy](https://github.com/karolkozer/agentwhy) - Apache-2.0 local CLI (`npx @agentwhy/cli`) that refuses an AI coding agent's obvious reads of `.env` files and keys, and reads the session records Claude Code, Codex and GitHub Copilot keep to show which private file the agent reached, why, and which key to change. Not a sandbox.
 - [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) - Apache-2.0 CLI that scans MCP server source and packages for unsafe data flows, checks remote servers for authentication, and reports findings and coverage gaps in SARIF for CI.
 - [BlackAudit](https://blackaudit.app) - Closed-source security scanner for web apps. The free preview shows a score and finding counts (confirmed email required). Audit ($99 once per app) and Watch ($39/month) add live checks after ownership verification, with evidence and fix suggestions for each finding.
+- [Production-Readiness Checklist](https://github.com/MuhammadAhsanAli/production-readiness-checklist) - MIT-licensed checklist of 15 checks to run before an AI-built app gets real users (secrets, per-record authorization, backups, queues, rollbacks, ownership and costs), with read-only scripts for secrets in a built bundle, Supabase tables without RLS or with open policies, and security headers.
 
 ## Documentation for AI Coding
 
