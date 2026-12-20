@@ -82,6 +82,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [iavica](https://iavica.com/) - storage, email sign-in, sharing and hosting for the single-file HTML apps that ChatGPT, Claude or Gemini write: the assistant connects it from one sentence in the prompt, and the app gets its own address at name.iavica.app, private or public.
 - [Vibes DIY](https://vibes.diy/) - Browser-based AI app builder: describe an app in a sentence and get a hosted web app with synced data, sign-in and a shareable link; agents can build apps through the `npx vibes-diy` CLI or MCP.
 - [ThreeNative Studio](https://threenative.com/studio/) - chat with an AI agent to build a 3D Three.js game, play it in a live preview, and export the TypeScript source; free trial, no card.
+- [WeFork](https://wefork.ai/) - Zero-install conversational AI game studio and remixable browser game community: play 2D/3D HTML5 Canvas & WebGL mini-games on desktop or mobile, generate new games in chat, or one-click Fork/Remix any community game with preserved creator lineage. Free to play and create.
 
 ## Mobile-first Tools
 
