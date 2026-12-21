@@ -298,6 +298,8 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
 - [Endless Mind](https://github.com/freeideas/EndlessMind) - Open-source (MIT or Apache-2.0) `endlessmind` CLI that runs a multiplayer browser game written by a coding agent and gives it a public link through a relay. Players join in the browser with no install or account, and the link works while the host program keeps running.
 
+- **[Kith](https://github.com/connorhriley/kith)** - Local coordination layer for running parallel coding agents at scale across Claude Code, Cursor, and Codex: exclusive file claims, worktree adoption, port/command locks, verified staging merges, editor sidebar, macOS menu bar, and zero-install `npx kith-coord audit`. MIT.
+
 ## Security & Pre-Deploy Checks
 
 AI-generated apps often ship with exposed secrets, open databases, or missing security headers. These tools help you catch issues before going live.
