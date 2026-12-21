@@ -37,6 +37,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 
 - [Bolt.new](https://bolt.new/) - Prompt-based builder and deployment environment for web and mobile apps.
 - [Lovable](https://lovable.dev/) - Prompt-based builder for full-stack web apps.
+- [Seele AI](https://www.seeles.ai/) - Build a game in chat and playtest changes to level layouts and controls in the browser.
 - [v0 by Vercel](https://v0.dev/chat) - AI assistant for building Next.js frontends.
 - [Replit](https://replit.com/) - Browser-based development environment with an AI agent that builds apps from a description.
 - [Create](https://www.create.xyz/) - Prompt-based builder for websites, web apps, and other tools.
