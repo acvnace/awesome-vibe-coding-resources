@@ -231,6 +231,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Klar](https://github.com/klar-run/klar) - MIT-licensed Claude Code plugin and local MCP server (`klar-mcp`) that let coding agents add React chart components in plain SVG and example dashboards to an app; the charts also install with npm or the shadcn CLI.
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
 - [Rush](https://github.com/phnx-labs/rush-mcp) - MIT plugin for Claude Code, Codex, Cursor and Gemini CLI that sends a task to an agent on Rush’s hosted cloud through a remote MCP server and brings back a pull request, review, report or files. Needs a Rush account. Runs use your connected Claude or ChatGPT account, or Rush’s models during the free trial.
+- [StaticBox](https://staticbox.co/) - MIT plugin for Claude Code, Codex, and Cursor with a hosted Streamable HTTP MCP server (`https://staticbox.co/mcp`) providing a persistent cloud Chrome browser on a fixed US residential IP for staging checks and authenticated web workflows. Instant 5-minute guest browser and 7-day free trial, then $5/month.
 
 ## Command Line Tools
 
