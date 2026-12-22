@@ -231,6 +231,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Klar](https://github.com/klar-run/klar) - MIT-licensed Claude Code plugin and local MCP server (`klar-mcp`) that let coding agents add React chart components in plain SVG and example dashboards to an app; the charts also install with npm or the shadcn CLI.
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
 - [Rush](https://github.com/phnx-labs/rush-mcp) - MIT plugin for Claude Code, Codex, Cursor and Gemini CLI that sends a task to an agent on Rush’s hosted cloud through a remote MCP server and brings back a pull request, review, report or files. Needs a Rush account. Runs use your connected Claude or ChatGPT account, or Rush’s models during the free trial.
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`, registry `ai.veselo/mcp`), npm CLI (`npx veselo-ai`), and OpenAI/Anthropic-compatible API (`https://veselo.ai/v1`) that let Claude Code, Cursor, VS Code, and Codex access 205 LLM, video, image, TTS, STT, and music models. Requires a Veselo account; usage is billed per request.
 
 ## Command Line Tools
 
