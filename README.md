@@ -298,6 +298,8 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
 - [Endless Mind](https://github.com/freeideas/EndlessMind) - Open-source (MIT or Apache-2.0) `endlessmind` CLI that runs a multiplayer browser game written by a coding agent and gives it a public link through a relay. Players join in the browser with no install or account, and the link works while the host program keeps running.
 
+- [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) - Open-source MIT CLI that reads local logs across 36 AI coding tools (Claude Code, Codex, Antigravity, Cursor, OpenCode, and more) to track token usage, prompt cache hit rates, and estimated costs across 350+ model pricings. Source code and prompts stay local.
+
 ## Security & Pre-Deploy Checks
 
 AI-generated apps often ship with exposed secrets, open databases, or missing security headers. These tools help you catch issues before going live.
