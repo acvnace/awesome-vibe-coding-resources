@@ -422,6 +422,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [nihongo-ui-lite](https://github.com/nihongo-ui/nihongo-ui-lite) - Free, MIT-licensed DESIGN-ja-lite.md rule file for Claude Code, Cursor and v0 that sets Japanese fonts, line-height, line length and kinsoku line-breaking, plus a Playwright checker that counts broken headings, tight line-height, small text and kinsoku violations at 375px and 1280px.
 - [TerminalBlog OSS Coding Agent Leaderboard](https://terminalblog.com/leaderboard/) - Daily ranking of 21 open-source coding agents (Codex CLI, OpenCode, Gemini CLI, Cline, Goose and others) by weekly npm/PyPI downloads, GitHub stars and forks, 30-day commits and new issues, with every source linked and the weighting published.
 - [Cursor DeepSeek Template](https://github.com/bshx2024/cursor-deepseek-template) - MIT-licensed starter configuration (.cursorrules, .cursor/rules/deepseek.mdc, .env.example, and a Node.js connection test script) for running Cursor, Claude Code CLI, and Cline / Roo Code through the APIVALE OpenAI- and Anthropic-compatible gateway.
+- [T Salon 429 Error Wiki & Quota Reset Alerts](https://www.tsalon.tech/en/errors/) - Free, zero-signup library of 21 rate-limit troubleshooting guides (Claude 5h/weekly pacing, Codex Reset Cards, Antigravity third-party 429s, prompt-cache expiry) with live RSS/webhook [quota reset alerts](https://www.tsalon.tech/en/whenreset/alerts/) and an [open JSON dataset](https://github.com/Code-T/ai-coding-quotas).
 
 ## News and Social Media
 
