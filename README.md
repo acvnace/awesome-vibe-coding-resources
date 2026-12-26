@@ -82,6 +82,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [iavica](https://iavica.com/) - storage, email sign-in, sharing and hosting for the single-file HTML apps that ChatGPT, Claude or Gemini write: the assistant connects it from one sentence in the prompt, and the app gets its own address at name.iavica.app, private or public.
 - [Vibes DIY](https://vibes.diy/) - Browser-based AI app builder: describe an app in a sentence and get a hosted web app with synced data, sign-in and a shareable link; agents can build apps through the `npx vibes-diy` CLI or MCP.
 - [ThreeNative Studio](https://threenative.com/studio/) - chat with an AI agent to build a 3D Three.js game, play it in a live preview, and export the TypeScript source; free trial, no card.
+- [GliaKit Studio](https://www.gliakit.com/) - AI app designer: describe a web app and get every page designed in one consistent look, then export it as Next.js and shadcn/ui code or editable Figma layers. $39/month; 14-day trial with no card, export on the paid plan.
 
 ## Mobile-first Tools
 
