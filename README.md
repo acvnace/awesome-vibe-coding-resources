@@ -239,6 +239,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
 - [Rush](https://github.com/phnx-labs/rush-mcp) - MIT plugin for Claude Code, Codex, Cursor and Gemini CLI that sends a task to an agent on Rush’s hosted cloud through a remote MCP server and brings back a pull request, review, report or files. Needs a Rush account. Runs use your connected Claude or ChatGPT account, or Rush’s models during the free trial.
 - [FewerOC](https://github.com/RUBRIC2013/FewerOC) - Free (proprietary freeware, not open source) OpenCode V2 plugin that deterministically trims redundant old tool results (logs, superseded reads, bulky JSON) before each model request and keeps digest-verified recovery handles to restore omitted content; one file, no dependencies, no telemetry.
+- [Lomen](https://lomenanalytics.com/docs) - Cookie-free website analytics with a hosted MCP server, so Claude, ChatGPT and Lovable can answer questions about a site's traffic, revenue and live visitors after you sign in with OAuth. Adding the tracking script is one prompt in Lovable, Bolt, Cursor or Claude Code. Free during the beta.
 
 ## Command Line Tools
 
