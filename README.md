@@ -305,6 +305,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
 - [Endless Mind](https://github.com/freeideas/EndlessMind) - Open-source (MIT or Apache-2.0) `endlessmind` CLI that runs a multiplayer browser game written by a coding agent and gives it a public link through a relay. Players join in the browser with no install or account, and the link works while the host program keeps running.
 - [agentdiet](https://github.com/rktdev/agentdiet) - Local CLI (`npx agentdiet`) that audits the startup context of Claude Code, Codex CLI, Cursor, Gemini CLI and OpenCode, flags unused MCP servers and skills from session logs, and trims them with SHA-256 backups for byte-for-byte restore. MIT.
+- [Zipline](https://zipline.fast/docs/for-agents#cli) - CLI that lets a coding agent follow GitHub Actions jobs on Zipline's hosted Linux runners: list failed runs, search a job's log, rerun the failed jobs and wait for the result, with `--json` on every command. The runners are Linux x86-64 only; 12,000 vCPU-minutes a month are free, then paid. Installs with `curl -fsSL https://zipline.fast/install | sh` on macOS and Linux.
 
 ## Security & Pre-Deploy Checks
 
