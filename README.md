@@ -361,6 +361,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [BlackAudit](https://blackaudit.app) - Closed-source security scanner for web apps. The free preview shows a score and finding counts (confirmed email required). Audit ($99 once per app) and Watch ($39/month) add live checks after ownership verification, with evidence and fix suggestions for each finding.
 - [Stack Sentinel Lite](https://github.com/NorthlineSystems/stack-sentinel-lite) - Free offline Python script (standard library only) that flags SQL migration tables without `enable row level security`, secret env vars with a `NEXT_PUBLIC_` prefix and hardcoded live Stripe keys in Next.js and Supabase repos. Source-available, not open source; free edition of the paid Stack Sentinel Pro.
 - [Slop Gate Lite](https://github.com/NorthlineSystems/slop-gate-lite) - Free offline Python script (standard library only) that checks a git diff in Python or JS/TS for imports missing from the project's manifests, debug leftovers, truncation comments and oversized diffs. Source-available, not open source; free edition of the paid Slop Gate Pro.
+- [VladZ.ai Launch Readiness](https://www.vladz.ai/check) - Free, no-signup, read-only scan of a live URL: exposed keys in shipped JavaScript, security headers, trackers before consent, AI-search crawler access, share cards and phone tap targets. Paid fix-prompt kits cost $39 or $79; a read-only GitHub code audit is $299.
 
 ## Documentation for AI Coding
 
