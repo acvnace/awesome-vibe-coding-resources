@@ -361,6 +361,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [BlackAudit](https://blackaudit.app) - Closed-source security scanner for web apps. The free preview shows a score and finding counts (confirmed email required). Audit ($99 once per app) and Watch ($39/month) add live checks after ownership verification, with evidence and fix suggestions for each finding.
 - [Stack Sentinel Lite](https://github.com/NorthlineSystems/stack-sentinel-lite) - Free offline Python script (standard library only) that flags SQL migration tables without `enable row level security`, secret env vars with a `NEXT_PUBLIC_` prefix and hardcoded live Stripe keys in Next.js and Supabase repos. Source-available, not open source; free edition of the paid Stack Sentinel Pro.
 - [Slop Gate Lite](https://github.com/NorthlineSystems/slop-gate-lite) - Free offline Python script (standard library only) that checks a git diff in Python or JS/TS for imports missing from the project's manifests, debug leftovers, truncation comments and oversized diffs. Source-available, not open source; free edition of the paid Slop Gate Pro.
+- [Production-Readiness Checklist](https://github.com/MuhammadAhsanAli/production-readiness-checklist) - MIT-licensed checklist of 15 checks to run before an AI-built app gets real users (secrets, per-record authorization, backups, queues, rollbacks, ownership and costs), with read-only scripts for secrets in a built bundle, Supabase tables without RLS or with open policies, and security headers.
 
 ## Documentation for AI Coding
 
