@@ -102,6 +102,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Cawide](https://cawide.dev) - Native iPhone app and open source CLI to run Claude Code, Codex, OMP and OpenCode on your computer and control them from your phone with a PTY terminal, one-tap approvals, Git diff review, and encrypted peer-to-peer QUIC connection.
 - [Multigravity](https://github.com/GHSaiMo/antigravity-mobile) - open-source (MIT) native iOS and Android apps and a web client backed by a local Go gateway (`mgy`) for controlling local Google Antigravity coding sessions over LAN or an end-to-end encrypted relay, with remote tool approvals, `/swarm` board views, multi-account quota monitoring, and iOS APNs lock-screen approvals, Dynamic Island Live Activities, and offline Demo Mode.
 - [Cosyra](https://cosyra.com) - iPhone and Android app for running Claude Code, Codex and OpenCode from your phone, either in a persistent cloud Ubuntu workspace or on your own Mac, Linux machine or VPS through Cosyra's free Remote Control, with a file viewer, per-file diff review and screenshot attachments. Closed source; the cloud workspace is $20 or $30/month, and agents use your own provider accounts.
+- [Snapp](https://snappai.co/) - chat-based builder for native iOS and Android apps (React Native and Expo), websites and games, with a live preview on your phone, one-tap publishing to the App Store and Google Play, and a remote MCP server (`https://snappai.co/mcp`) for Claude and other MCP clients.
 
 ## IDEs and Code Editors
 
