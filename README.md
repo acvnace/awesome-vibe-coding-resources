@@ -62,6 +62,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [onomeo](https://onomeo.com/) - builds small browser games from a one-sentence prompt, using free models with no card required; in public beta.
 - [ArtiGram](https://artigram.cafeboon.com) - free place to publish what your AI built (HTML, React, SVG, Markdown, Mermaid) as a live shareable page, with a hosted [MCP server](https://artigram.cafeboon.com/mcp) so Claude and other agents can search and post.
 - [FileShare Pro](https://file-share-pro.com/) - host the HTML file or folder your AI tool made (a Claude artifact, ChatGPT canvas or exported build) at a link that stays out of search; replace the file and the same link shows the new version, and viewers can comment on the page without an account. Has an MCP server so Claude can publish pages. Free plan.
+- [VibeFather](https://vibefather.ai) - composable vibe coding asset library of 1,100+ original website templates, playable shadcn/ui components, 60fps motion effects, and 80 free DESIGN.md design systems, with live demos, a hosted [MCP server](https://mcp.vibefather.ai), Agent Skill, and CLI.
 
 - [Massvai](https://massvai.com/) - AI agent that builds full-stack Next.js apps from a prompt, with live preview, Supabase setup, GitHub sync and one-click Vercel deploy.
 - [SPOE](https://spoe.ai/) - prompt to a full-stack Next.js, Fastify and Postgres app; a second model from another family reviews every change, and the export is signed and runs with docker compose up, with nothing of SPOE inside.
