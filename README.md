@@ -85,6 +85,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Vibes DIY](https://vibes.diy/) - Browser-based AI app builder: describe an app in a sentence and get a hosted web app with synced data, sign-in and a shareable link; agents can build apps through the `npx vibes-diy` CLI or MCP.
 - [ThreeNative Studio](https://threenative.com/studio/) - chat with an AI agent to build a 3D Three.js game, play it in a live preview, and export the TypeScript source; free trial, no card.
 - [GliaKit Studio](https://www.gliakit.com/) - AI app designer: describe a web app and get every page designed in one consistent look, then export it as Next.js and shadcn/ui code or editable Figma layers. $39/month; 14-day trial with no card, export on the paid plan.
+- [Founden](https://founden.ai) - AI company builder that ships a server-rendered site, customer app with sign-in, PostgreSQL, Stripe payments, custom-domain email, and back office in one codebase; includes a $0/mo Pay when you earn option (10% of revenue) and a Mac desktop app for Claude Code, Codex, and Antigravity.
 
 ## Mobile-first Tools
 
@@ -361,6 +362,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [BlackAudit](https://blackaudit.app) - Closed-source security scanner for web apps. The free preview shows a score and finding counts (confirmed email required). Audit ($99 once per app) and Watch ($39/month) add live checks after ownership verification, with evidence and fix suggestions for each finding.
 - [Stack Sentinel Lite](https://github.com/NorthlineSystems/stack-sentinel-lite) - Free offline Python script (standard library only) that flags SQL migration tables without `enable row level security`, secret env vars with a `NEXT_PUBLIC_` prefix and hardcoded live Stripe keys in Next.js and Supabase repos. Source-available, not open source; free edition of the paid Stack Sentinel Pro.
 - [Slop Gate Lite](https://github.com/NorthlineSystems/slop-gate-lite) - Free offline Python script (standard library only) that checks a git diff in Python or JS/TS for imports missing from the project's manifests, debug leftovers, truncation comments and oversized diffs. Source-available, not open source; free edition of the paid Slop Gate Pro.
+- [Prototype Launch Check](https://github.com/founden-bot/prototype-launch-check) - MIT-licensed zero-dependency CLI and GitHub Action (`npx github:founden-bot/prototype-launch-check`) that audits Rocket.new, Anything, Lovable, Bolt.new, Replit, and v0 exports for 8 launch blockers (missing webhooks, localStorage-only state, exposed secrets, SEO metadata, and shutdown CDN dependencies).
 
 ## Documentation for AI Coding
 
