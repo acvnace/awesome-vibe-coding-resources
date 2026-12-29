@@ -305,6 +305,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
 - [Endless Mind](https://github.com/freeideas/EndlessMind) - Open-source (MIT or Apache-2.0) `endlessmind` CLI that runs a multiplayer browser game written by a coding agent and gives it a public link through a relay. Players join in the browser with no install or account, and the link works while the host program keeps running.
 - [agentdiet](https://github.com/rktdev/agentdiet) - Local CLI (`npx agentdiet`) that audits the startup context of Claude Code, Codex CLI, Cursor, Gemini CLI and OpenCode, flags unused MCP servers and skills from session logs, and trims them with SHA-256 backups for byte-for-byte restore. MIT.
+- [Vibe Usage](https://github.com/vibe-cafe/vibe-usage) - MIT-licensed CLI (`npx @vibe-cafe/vibe-usage`) that parses local session logs from Claude Code, Codex CLI, Antigravity, Cursor, OpenCode, and other AI coding tools to track token usage, prompt cache hit rates, and estimated costs. Syncs aggregated token counts (by tool, model, and time bucket) to the `vibefriends.com` dashboard by default (`--no-daemon` disables background sync); source code, prompts, responses, and file paths stay on the local machine.
 
 ## Security & Pre-Deploy Checks
 
