@@ -167,6 +167,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Super Agent](https://super-agent.team/) - Desktop app for macOS and Windows plus a web app that runs Claude Code or Codex across your own computers, and you chat with its bots from a browser, including on your phone. Each bot has its own autonomy level, from read only to full access, and by default the agent's own reviewer decides so only possibly unsafe actions ask you; Pro adds an assistant that hands tasks to the right bot and reports back, plus WeChat and Telegram. Closed source; free plan, Pro $14.90/month.
 - [Verre](https://github.com/EveningStudy/verre) - Open-source (MIT) Rust and Tauri app for macOS, Windows and Linux, with a headless web mode (`verre serve`), that runs Claude Code, Codex and 20 ACP agents in one window without injecting prompts or MCP servers. Includes transcript search and phone approvals over Tailscale or the local network.
 - [SayDart](https://saydart.com/) - Cloud-based voice typing for Windows and macOS. Dictate and insert cleaned-up text at the cursor in Cursor, Slack, and most text fields. Includes voice translation and a personal dictionary. Closed source; requires a SayDart account. Free plan: about 5,000 words per week. Pro: $15/month or $144/year.
+- [claude-kk](https://github.com/kk43994/claude-kk) - Desktop client that sets up a local Claude Code environment in one click; users sign in with their own Anthropic account, and no account or API endpoint is provided.
 
 ## Plugins and Extensions
 
