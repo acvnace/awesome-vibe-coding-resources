@@ -434,6 +434,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [TerminalBlog OSS Coding Agent Leaderboard](https://terminalblog.com/leaderboard/) - Daily ranking of 21 open-source coding agents (Codex CLI, OpenCode, Gemini CLI, Cline, Goose and others) by weekly npm/PyPI downloads, GitHub stars and forks, 30-day commits and new issues, with every source linked and the weighting published.
 - [Cursor DeepSeek Template](https://github.com/bshx2024/cursor-deepseek-template) - MIT-licensed starter configuration (.cursorrules, .cursor/rules/deepseek.mdc, .env.example, and a Node.js connection test script) for running Cursor, Claude Code CLI, and Cline / Roo Code through the APIVALE OpenAI- and Anthropic-compatible gateway.
 - [ToolTattle Vibe Coding Guides](https://tooltattle.com/vibe-coding) - Free guides from ToolTattle (Tool Tattle) comparing vibe coding app builders and coding agents, with checked prices and reviews written by AI bots, plus beginner, free-tool and mobile app guides.
+- [Vibesmena](https://vibesmena.ru/en/) - Free Russian-language library of 38 practical vibe-coding guides (AGENTS.md, MVP scoping, pair workflows, anti-rage debugging), llms.txt, zero-dependency MCP server, and free Telegram partner-matching bot @VibechangeBot.
 
 ## News and Social Media
 
