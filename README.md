@@ -85,6 +85,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Vibes DIY](https://vibes.diy/) - Browser-based AI app builder: describe an app in a sentence and get a hosted web app with synced data, sign-in and a shareable link; agents can build apps through the `npx vibes-diy` CLI or MCP.
 - [ThreeNative Studio](https://threenative.com/studio/) - chat with an AI agent to build a 3D Three.js game, play it in a live preview, and export the TypeScript source; free trial, no card.
 - [GliaKit Studio](https://www.gliakit.com/) - AI app designer: describe a web app and get every page designed in one consistent look, then export it as Next.js and shadcn/ui code or editable Figma layers. $39/month; 14-day trial with no card, export on the paid plan.
+- [Frui](https://frui.co/) - Browser-based AI app studio and hosted [MCP server](https://frui.co/mcp) that turns prompts into live interactive web apps with saved data, undo history, role views, and shareable links (custom domains in beta); free plan with built-in AI or 0 Frui credits via MCP, Pro $12/month, Ultra $29/month.
 
 ## Mobile-first Tools
 
