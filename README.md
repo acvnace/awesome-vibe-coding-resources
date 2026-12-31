@@ -239,6 +239,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
 - [Rush](https://github.com/phnx-labs/rush-mcp) - MIT plugin for Claude Code, Codex, Cursor and Gemini CLI that sends a task to an agent on Rush’s hosted cloud through a remote MCP server and brings back a pull request, review, report or files. Needs a Rush account. Runs use your connected Claude or ChatGPT account, or Rush’s models during the free trial.
 - [FewerOC](https://github.com/RUBRIC2013/FewerOC) - Free (proprietary freeware, not open source) OpenCode V2 plugin that deterministically trims redundant old tool results (logs, superseded reads, bulky JSON) before each model request and keeps digest-verified recovery handles to restore omitted content; one file, no dependencies, no telemetry.
+- [Rowferry for Google Sheets](https://addons.greatwork.company/sheets-sql?ref=awesome-vibe-coding-resources) - Run SQL on MySQL, PostgreSQL, SQL Server or Oracle, keep results fresh in Google Sheets. Cell values become bound parameters, refresh runs hourly to weekly, your password stays in your Google account.
 
 ## Command Line Tools
 
