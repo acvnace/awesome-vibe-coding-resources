@@ -239,6 +239,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [Importly](https://www.importly.io/docs/integrations/mcp) - Hosted MCP server that gives coding agents integration examples and tools to test media imports, transcripts, and metadata from supported sites.
 - [Rush](https://github.com/phnx-labs/rush-mcp) - MIT plugin for Claude Code, Codex, Cursor and Gemini CLI that sends a task to an agent on Rush’s hosted cloud through a remote MCP server and brings back a pull request, review, report or files. Needs a Rush account. Runs use your connected Claude or ChatGPT account, or Rush’s models during the free trial.
 - [FewerOC](https://github.com/RUBRIC2013/FewerOC) - Free (proprietary freeware, not open source) OpenCode V2 plugin that deterministically trims redundant old tool results (logs, superseded reads, bulky JSON) before each model request and keeps digest-verified recovery handles to restore omitted content; one file, no dependencies, no telemetry.
+- [usage-band](https://github.com/KhadeerBasha1232/claude-usage-mod) - MIT-licensed Claude Code mod that shows your 5-hour and weekly limits, reset times, context window and estimated session cost in a line above the prompt, and says when you will run out at your current pace. Reads local data only, no network requests.
 
 ## Command Line Tools
 
