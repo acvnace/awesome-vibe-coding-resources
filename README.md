@@ -86,7 +86,9 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [ThreeNative Studio](https://threenative.com/studio/) - chat with an AI agent to build a 3D Three.js game, play it in a live preview, and export the TypeScript source; free trial, no card.
 - [GliaKit Studio](https://www.gliakit.com/) - AI app designer: describe a web app and get every page designed in one consistent look, then export it as Next.js and shadcn/ui code or editable Figma layers. $39/month; 14-day trial with no card, export on the paid plan.
 
-- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; Seb AI Studio; API available. All models trained by Seb AI Inc.## Mobile-first Tools
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; Seb AI Studio; API available. All models trained by Seb AI Inc.
+
+## Mobile-first Tools
 
 - [Vibecode](https://www.vibecodeapp.com/) - Mobile app for building mobile apps.
 - [Primio](https://primio.dev/) - chat-based builder that turns prompts into full Flutter apps for mobile and web, with live preview, an in-browser emulator, and one-click publishing to the app stores.
