@@ -305,6 +305,7 @@ Add resources that help people build, test, or ship software with AI. Use the re
 - [unbottled.ai](https://unbottled.ai/en-GLOBAL/docs/api#coding-tools) - Multi-model API gateway for Claude Code, Codex CLI, and OpenCode. The source is available for self-hosting, and hosted API access is paid.
 - [Endless Mind](https://github.com/freeideas/EndlessMind) - Open-source (MIT or Apache-2.0) `endlessmind` CLI that runs a multiplayer browser game written by a coding agent and gives it a public link through a relay. Players join in the browser with no install or account, and the link works while the host program keeps running.
 - [agentdiet](https://github.com/rktdev/agentdiet) - Local CLI (`npx agentdiet`) that audits the startup context of Claude Code, Codex CLI, Cursor, Gemini CLI and OpenCode, flags unused MCP servers and skills from session logs, and trims them with SHA-256 backups for byte-for-byte restore. MIT.
+- [Awesome CLI for Agents](https://github.com/PerrinYong/awesome-cli-for-agents) - Open-source catalog (CC0-1.0) and portable routing skill (`npx skills add PerrinYong/awesome-cli-for-agents`) of 116 non-interactive CLI tools (`--json`, headless, `--dry-run`) and 4 workflow guides for Claude Code, Codex, Cursor, and Gemini CLI, scored on a public 100-point rubric with 71 local binary trials and an `llms.txt` index.
 
 ## Security & Pre-Deploy Checks
 
