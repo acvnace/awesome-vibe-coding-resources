@@ -362,6 +362,7 @@ AI-generated apps often ship with exposed secrets, open databases, or missing se
 - [Stack Sentinel Lite](https://github.com/NorthlineSystems/stack-sentinel-lite) - Free offline Python script (standard library only) that flags SQL migration tables without `enable row level security`, secret env vars with a `NEXT_PUBLIC_` prefix and hardcoded live Stripe keys in Next.js and Supabase repos. Source-available, not open source; free edition of the paid Stack Sentinel Pro.
 - [Slop Gate Lite](https://github.com/NorthlineSystems/slop-gate-lite) - Free offline Python script (standard library only) that checks a git diff in Python or JS/TS for imports missing from the project's manifests, debug leftovers, truncation comments and oversized diffs. Source-available, not open source; free edition of the paid Slop Gate Pro.
 
+- [SCOUT MCP](https://github.com/anzy-renlab-ai/scout-mcp) - Remote Streamable HTTP MCP server (`https://scout.renlab.ai/mcp`) and Agent Skill that stress-test SaaS pricing pages, landing copy, and PR diffs with skeptical North American buyer panels before shipping. Free zero-key 3-buyer sandbox; full multi-wave studies on paid/free-credit tier.
 ## Documentation for AI Coding
 
 - [AI Game Dev Framework](https://github.com/Cooperzheng/ai-game-dev-framework) - MIT-licensed documentation and agent workflow starter for game development, with design decision boundaries, project onboarding, and versioned delivery reviews.
